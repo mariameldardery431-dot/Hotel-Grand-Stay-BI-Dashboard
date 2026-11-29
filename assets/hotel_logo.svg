@@ -1,0 +1,20 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="28" fill="#142F4B"/>
+  <g fill="none" stroke="#C49A5A" stroke-width="5" stroke-linejoin="round">
+    <path d="M45 145V76L100 35L155 76V145"/>
+    <path d="M72 145V92H128V145"/>
+    <path d="M88 145V112H112V145"/>
+    <path d="M57 82H143"/>
+    <path d="M100 20V35"/>
+  </g>
+  <g fill="#F7F4EE">
+    <rect x="59" y="91" width="13" height="13" rx="2"/>
+    <rect x="128" y="91" width="13" height="13" rx="2"/>
+    <rect x="59" y="113" width="13" height="13" rx="2"/>
+    <rect x="128" y="113" width="13" height="13" rx="2"/>
+  </g>
+  <path d="M100 9L104 17L113 18L106 24L108 33L100 28L92 33L94 24L87 18L96 17Z" fill="#C49A5A"/>
+  <text x="100" y="169" text-anchor="middle" fill="#C49A5A" font-size="17" font-weight="bold" letter-spacing="2">HOTEL</text>
+  <text x="100" y="187" text-anchor="middle" fill="#F7F4EE" font-size="10" letter-spacing="2">GRAND STAY</text>
+</svg>
