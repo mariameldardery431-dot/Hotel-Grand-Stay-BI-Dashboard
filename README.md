@@ -62,3 +62,9 @@ Additional features include:
 
 ## Project Purpose
 This project demonstrates how Business Intelligence tools can transform raw business data into interactive reports and actionable insights.
+
+
+## Project Links
+
+- **Live Dashboard:** [Hotel Grand Stay](https://hotel-grand-stay-bi-dashboard.streamlit.app/)
+- **GitHub Repository:** [View Source Code](https://github.com/mariameldardery431-dot/Hotel-Grand-Stay-BI-Dashboard)
